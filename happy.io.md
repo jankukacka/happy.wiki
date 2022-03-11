@@ -2,7 +2,14 @@
 
 Module for reading and writing files.
 
-### load(filename, **kwargs):
+#### Functions
+* [load](#load): load a file
+* [save](#save): save data to a file
+* [ensure_folder](#ensure_folder): check if a folder exists and create it if not
+
+---
+
+### <a id='load'></a>load(filename, **kwargs):
 
 Loads file. Handles multiple formats (.mat, .nii, .nii.gz, .hdr, .mha, .npy, .npz, .pkl, .json, .csv) and selects the appropriate method to open them.
 
@@ -13,7 +20,7 @@ Loads file. Handles multiple formats (.mat, .nii, .nii.gz, .hdr, .mha, .npy, .np
 
 ---
 
-### save(filename, data, overwrite=False, parents=False, **kwargs):
+### <a id='save'></a>save(filename, data, overwrite=False, parents=False, **kwargs):
 
 Saves data to a file. Supports various file formats (Nifti: .nii.gz, .gif, Pickle: .pkl)
 
@@ -31,7 +38,7 @@ Saves data to a file. Supports various file formats (Nifti: .nii.gz, .gif, Pickl
 
 ---
 
-### ensure_folder(path):
+### <a id='ensure_folder'></a>ensure_folder(path):
 
 Make sure a folder exists.
 
